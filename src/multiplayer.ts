@@ -94,7 +94,7 @@ const BOT_NAMES = [
 // relay/) everywhere else.
 // (A function, not a constant, so this module also loads in the Node tests.)
 const relayUrl = () => location.hostname.endsWith('github.io')
-  ? 'wss://lpb-rooms.zancato-t.workers.dev'
+  ? 'wss://lpb-rooms.snowu.workers.dev'
   : `ws://${location.hostname || 'localhost'}:8787`;
 
 // Thin relay client: one WebSocket, auto-reconnect (re-sending our presence meta so
