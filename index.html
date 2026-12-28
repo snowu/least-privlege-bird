@@ -419,6 +419,7 @@
     #overlay input::placeholder { color: #b0c1d8; opacity: 1; }
     #overlay #btn-mp { background: #f2ce70; color: #152238; border-color: #fff1bb; }
     #overlay #btn-mp:hover { background: #ffe29b; }
+    #more-games { font-family: var(--font-body); font-size: 11px; color: #b7d9ff; }
     #btn-recover-home { font-family: var(--font-body) !important; font-size: 11px !important; color: #b7d9ff !important; }
     #avatar-picker { flex-wrap: wrap; justify-content: center; max-width: 660px; gap: 7px; }
     .avatar-opt { background: #0c192c; border: 2px solid #49617e; border-radius: 2px; padding: 7px; min-width: 60px; }
@@ -482,7 +483,7 @@
     .avatar-opt span, #avatar-picker-go .avatar-opt span,
     #avatar-picker-mp .avatar-opt span, body.is-mobile .avatar-opt span,
     body.is-mobile #avatar-picker-go .avatar-opt span { font-size: 8px; }
-    #btn-recover-home, #disclaimer-modal p, #disclaimer-modal button { font-size: 8px !important; }
+    #btn-recover-home, #more-games, #disclaimer-modal p, #disclaimer-modal button { font-size: 8px !important; }
     #mp-code { font-size: 16px; }
   </style>
 </head>
@@ -547,6 +548,7 @@
       <button id="btn-play" style="width:220px;">Login &amp; Play</button>
       <button id="btn-mp" class="secondary" style="min-width:220px;">👥 Multiplayer</button>
       <a id="btn-recover-home" href="#" style="font-family:var(--font-display);color:#7ca4f4;font-size:0.55rem;margin-top:4px;">🔑 Recover account with token</a>
+      <a id="more-games" href="https://snowu.github.io/">More from snowu</a>
 
       <!-- High Scores: corner badge (see #btn-scores rule below) — pulled out of the
            pick-name → pick-avatar → play motion so it stops getting fat-fingered.
